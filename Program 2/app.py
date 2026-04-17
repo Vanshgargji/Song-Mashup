@@ -89,6 +89,7 @@ def zip_file(filepath):
 
     return zip_path
 
+# there are some changes for testing related to send email
 
 # ----------------------------
 # Send Email
